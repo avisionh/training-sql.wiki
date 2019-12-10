@@ -15,11 +15,11 @@ The main purpose of defining these standards is consistency and utilisation of i
 *** 
 # Conventions
 - Upper Case
-    - This convention is used for SQL Keywords. *Example SELECT, FROM, WHERE, ORDER BY*
+    - This convention is used for SQL Keywords. *e.g. `SELECT`, `FROM`, `WHERE`, `ORDER BY`*
 - Pascal Casing
-    - This convention capitalises the very first character of each word. *Example: RiskScore, UserName, FirstName*
+    - This convention capitalises the very first character of each word. *e.g. RiskScore, UserName, FirstName*
 - Camel Casing
-    - Camel case is the practice of writing compound words or phrases such that each word or abbreviation in the middle of the phrase begins with a capital letter, with no intervening spaces or punctuation. *Example: riskScores, username, firstName*
+    - Camel case is the practice of writing compound words or phrases such that each word or abbreviation in the middle of the phrase begins with a capital letter, with no intervening spaces or punctuation. *e.g. riskScores, username, firstName*
 
 ***
 
@@ -76,12 +76,12 @@ Object Type | Convention | Example
 -	Try not to use spaces in the name
 -	Try to include comment block describing the Stored Procedure
 -	Try to keep code logic simple in each stored procedure. Split the code into multiple procedures if need be
--	Use NOCOUNT ON always. Sometimes even the simplest things can make a difference. 
-    - One of these simple items that should be part of every stored procedure is SET NOCOUNT ON. This one line of code, put at the top of a stored procedure turns off the messages that SQL Server sends back to the client after each T-SQL statement is executed. 
-    - This is performed for all SELECT, INSERT, UPDATE, and DELETE statements. Having this information is handy when you run a T-SQL statement in a query window, but when stored procedures are run there is no need for this information to be passed back to the client.
+-	Use `NOCOUNT ON` always. Sometimes even the simplest things can make a difference. 
+    - One of these simple items that should be part of every stored procedure is `SET NOCOUNT ON`. This one line of code, put at the top of a stored procedure turns off the messages that SQL Server sends back to the client after each T-SQL statement is executed. 
+    - This is performed for all `SELECT`, `INSERT`, `UPDATE`, and `DELETE` statements. Having this information is handy when you run a T-SQL statement in a query window, but when stored procedures are run there is no need for this information to be passed back to the client.
     - By removing this extra overhead from the network it can greatly improve overall performance for your database and application.
 
-If you still need to get the number of rows affected by the T-SQL statement that is executing you can still use the @@ROWCOUNT option. By issuing a SET NOCOUNT ON this function (@@ROWCOUNT) still works and can still be used in your stored procedures to identify how many rows were affected by the statement.
+If you still need to get the number of rows affected by the T-SQL statement that is executing you can still use the `@@ROWCOUNT` option. By issuing a `SET NOCOUNT` ON this function (`@@ROWCOUNT`) still works and can still be used in your stored procedures to identify how many rows were affected by the statement.
 
 ## SQL Function Naming
 -	Try to use Pascal casing
